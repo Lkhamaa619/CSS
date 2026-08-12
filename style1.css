@@ -1,0 +1,32 @@
+header {
+  width: 100vw;
+  height: 100vh;
+  background-color: red;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.card1 {
+  width: 100vw;
+  height: 20vh;
+  background-color: red;
+}
+.card2 {
+  width: 100vw;
+  height: 15vh;
+  background-color: white;
+}
+.card3 {
+  width: 100vw;
+  height: 30vh;
+  background-color: blue;
+}
+.card4 {
+  width: 100vw;
+  height: 15vh;
+  background-color: white;
+}
+.card5 {
+  width: 100vw;
+  height: 20vh;
+  background-color: red;
+}
